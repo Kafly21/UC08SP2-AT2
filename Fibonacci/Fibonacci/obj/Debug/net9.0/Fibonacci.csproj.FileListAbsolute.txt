@@ -1,0 +1,14 @@
+C:\Users\kauan\OneDrive\Documentos\C#\Fibonacci\Fibonacci\obj\Debug\net9.0\Fibonacci.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kauan\OneDrive\Documentos\C#\Fibonacci\Fibonacci\obj\Debug\net9.0\Fibonacci.AssemblyInfoInputs.cache
+C:\Users\kauan\OneDrive\Documentos\C#\Fibonacci\Fibonacci\obj\Debug\net9.0\Fibonacci.AssemblyInfo.cs
+C:\Users\kauan\OneDrive\Documentos\C#\Fibonacci\Fibonacci\obj\Debug\net9.0\Fibonacci.csproj.CoreCompileInputs.cache
+C:\Users\kauan\OneDrive\Documentos\C#\Fibonacci\Fibonacci\bin\Debug\net9.0\Fibonacci.exe
+C:\Users\kauan\OneDrive\Documentos\C#\Fibonacci\Fibonacci\bin\Debug\net9.0\Fibonacci.deps.json
+C:\Users\kauan\OneDrive\Documentos\C#\Fibonacci\Fibonacci\bin\Debug\net9.0\Fibonacci.runtimeconfig.json
+C:\Users\kauan\OneDrive\Documentos\C#\Fibonacci\Fibonacci\bin\Debug\net9.0\Fibonacci.dll
+C:\Users\kauan\OneDrive\Documentos\C#\Fibonacci\Fibonacci\bin\Debug\net9.0\Fibonacci.pdb
+C:\Users\kauan\OneDrive\Documentos\C#\Fibonacci\Fibonacci\obj\Debug\net9.0\Fibonacci.dll
+C:\Users\kauan\OneDrive\Documentos\C#\Fibonacci\Fibonacci\obj\Debug\net9.0\refint\Fibonacci.dll
+C:\Users\kauan\OneDrive\Documentos\C#\Fibonacci\Fibonacci\obj\Debug\net9.0\Fibonacci.pdb
+C:\Users\kauan\OneDrive\Documentos\C#\Fibonacci\Fibonacci\obj\Debug\net9.0\Fibonacci.genruntimeconfig.cache
+C:\Users\kauan\OneDrive\Documentos\C#\Fibonacci\Fibonacci\obj\Debug\net9.0\ref\Fibonacci.dll

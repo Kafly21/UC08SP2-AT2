@@ -1,0 +1,15 @@
+C:\Users\kauan\OneDrive\Documentos\C#\AcumuladoraPositivaSoma\bin\Debug\net9.0\AcumuladoraPositivaSoma.exe
+C:\Users\kauan\OneDrive\Documentos\C#\AcumuladoraPositivaSoma\bin\Debug\net9.0\AcumuladoraPositivaSoma.deps.json
+C:\Users\kauan\OneDrive\Documentos\C#\AcumuladoraPositivaSoma\bin\Debug\net9.0\AcumuladoraPositivaSoma.runtimeconfig.json
+C:\Users\kauan\OneDrive\Documentos\C#\AcumuladoraPositivaSoma\bin\Debug\net9.0\AcumuladoraPositivaSoma.dll
+C:\Users\kauan\OneDrive\Documentos\C#\AcumuladoraPositivaSoma\bin\Debug\net9.0\AcumuladoraPositivaSoma.pdb
+C:\Users\kauan\OneDrive\Documentos\C#\AcumuladoraPositivaSoma\obj\Debug\net9.0\AcumuladoraPositivaSoma.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kauan\OneDrive\Documentos\C#\AcumuladoraPositivaSoma\obj\Debug\net9.0\AcumuladoraPositivaSoma.AssemblyInfoInputs.cache
+C:\Users\kauan\OneDrive\Documentos\C#\AcumuladoraPositivaSoma\obj\Debug\net9.0\AcumuladoraPositivaSoma.AssemblyInfo.cs
+C:\Users\kauan\OneDrive\Documentos\C#\AcumuladoraPositivaSoma\obj\Debug\net9.0\AcumuladoraPositivaSoma.csproj.CoreCompileInputs.cache
+C:\Users\kauan\OneDrive\Documentos\C#\AcumuladoraPositivaSoma\obj\Debug\net9.0\AcumuladoraPositivaSoma.sourcelink.json
+C:\Users\kauan\OneDrive\Documentos\C#\AcumuladoraPositivaSoma\obj\Debug\net9.0\AcumuladoraPositivaSoma.dll
+C:\Users\kauan\OneDrive\Documentos\C#\AcumuladoraPositivaSoma\obj\Debug\net9.0\refint\AcumuladoraPositivaSoma.dll
+C:\Users\kauan\OneDrive\Documentos\C#\AcumuladoraPositivaSoma\obj\Debug\net9.0\AcumuladoraPositivaSoma.pdb
+C:\Users\kauan\OneDrive\Documentos\C#\AcumuladoraPositivaSoma\obj\Debug\net9.0\AcumuladoraPositivaSoma.genruntimeconfig.cache
+C:\Users\kauan\OneDrive\Documentos\C#\AcumuladoraPositivaSoma\obj\Debug\net9.0\ref\AcumuladoraPositivaSoma.dll

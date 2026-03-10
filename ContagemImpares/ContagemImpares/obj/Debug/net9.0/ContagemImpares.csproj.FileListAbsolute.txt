@@ -1,0 +1,15 @@
+C:\Users\kauan\OneDrive\Documentos\C#\ContagemImpares\ContagemImpares\obj\Debug\net9.0\ContagemImpares.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kauan\OneDrive\Documentos\C#\ContagemImpares\ContagemImpares\obj\Debug\net9.0\ContagemImpares.AssemblyInfoInputs.cache
+C:\Users\kauan\OneDrive\Documentos\C#\ContagemImpares\ContagemImpares\obj\Debug\net9.0\ContagemImpares.AssemblyInfo.cs
+C:\Users\kauan\OneDrive\Documentos\C#\ContagemImpares\ContagemImpares\obj\Debug\net9.0\ContagemImpares.csproj.CoreCompileInputs.cache
+C:\Users\kauan\OneDrive\Documentos\C#\ContagemImpares\ContagemImpares\obj\Debug\net9.0\ContagemImpares.sourcelink.json
+C:\Users\kauan\OneDrive\Documentos\C#\ContagemImpares\ContagemImpares\bin\Debug\net9.0\ContagemImpares.exe
+C:\Users\kauan\OneDrive\Documentos\C#\ContagemImpares\ContagemImpares\bin\Debug\net9.0\ContagemImpares.deps.json
+C:\Users\kauan\OneDrive\Documentos\C#\ContagemImpares\ContagemImpares\bin\Debug\net9.0\ContagemImpares.runtimeconfig.json
+C:\Users\kauan\OneDrive\Documentos\C#\ContagemImpares\ContagemImpares\bin\Debug\net9.0\ContagemImpares.dll
+C:\Users\kauan\OneDrive\Documentos\C#\ContagemImpares\ContagemImpares\bin\Debug\net9.0\ContagemImpares.pdb
+C:\Users\kauan\OneDrive\Documentos\C#\ContagemImpares\ContagemImpares\obj\Debug\net9.0\ContagemImpares.dll
+C:\Users\kauan\OneDrive\Documentos\C#\ContagemImpares\ContagemImpares\obj\Debug\net9.0\refint\ContagemImpares.dll
+C:\Users\kauan\OneDrive\Documentos\C#\ContagemImpares\ContagemImpares\obj\Debug\net9.0\ContagemImpares.pdb
+C:\Users\kauan\OneDrive\Documentos\C#\ContagemImpares\ContagemImpares\obj\Debug\net9.0\ContagemImpares.genruntimeconfig.cache
+C:\Users\kauan\OneDrive\Documentos\C#\ContagemImpares\ContagemImpares\obj\Debug\net9.0\ref\ContagemImpares.dll

@@ -1,0 +1,15 @@
+C:\Users\kauan\OneDrive\Documentos\C#\JogoDaAdvinhacao\bin\Debug\net9.0\JogoDaAdvinhacao.exe
+C:\Users\kauan\OneDrive\Documentos\C#\JogoDaAdvinhacao\bin\Debug\net9.0\JogoDaAdvinhacao.deps.json
+C:\Users\kauan\OneDrive\Documentos\C#\JogoDaAdvinhacao\bin\Debug\net9.0\JogoDaAdvinhacao.runtimeconfig.json
+C:\Users\kauan\OneDrive\Documentos\C#\JogoDaAdvinhacao\bin\Debug\net9.0\JogoDaAdvinhacao.dll
+C:\Users\kauan\OneDrive\Documentos\C#\JogoDaAdvinhacao\bin\Debug\net9.0\JogoDaAdvinhacao.pdb
+C:\Users\kauan\OneDrive\Documentos\C#\JogoDaAdvinhacao\obj\Debug\net9.0\JogoDaAdvinhacao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kauan\OneDrive\Documentos\C#\JogoDaAdvinhacao\obj\Debug\net9.0\JogoDaAdvinhacao.AssemblyInfoInputs.cache
+C:\Users\kauan\OneDrive\Documentos\C#\JogoDaAdvinhacao\obj\Debug\net9.0\JogoDaAdvinhacao.AssemblyInfo.cs
+C:\Users\kauan\OneDrive\Documentos\C#\JogoDaAdvinhacao\obj\Debug\net9.0\JogoDaAdvinhacao.csproj.CoreCompileInputs.cache
+C:\Users\kauan\OneDrive\Documentos\C#\JogoDaAdvinhacao\obj\Debug\net9.0\JogoDaAdvinhacao.sourcelink.json
+C:\Users\kauan\OneDrive\Documentos\C#\JogoDaAdvinhacao\obj\Debug\net9.0\JogoDaAdvinhacao.dll
+C:\Users\kauan\OneDrive\Documentos\C#\JogoDaAdvinhacao\obj\Debug\net9.0\refint\JogoDaAdvinhacao.dll
+C:\Users\kauan\OneDrive\Documentos\C#\JogoDaAdvinhacao\obj\Debug\net9.0\JogoDaAdvinhacao.pdb
+C:\Users\kauan\OneDrive\Documentos\C#\JogoDaAdvinhacao\obj\Debug\net9.0\JogoDaAdvinhacao.genruntimeconfig.cache
+C:\Users\kauan\OneDrive\Documentos\C#\JogoDaAdvinhacao\obj\Debug\net9.0\ref\JogoDaAdvinhacao.dll
